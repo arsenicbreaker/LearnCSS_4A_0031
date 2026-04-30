@@ -26,22 +26,39 @@
       <!-- Section About -->
       <section id="about-me">
         <div class="hero-kiri">
-          <h2>About Me</h2>
-          <p>
-            Hello, i'm Agustia Eriani im an informatics student at Universitas
-            Internasional Semen Indonesia
+          <span class="badge">Available for work</span>
+          <p class="greeting">Hello, I'm</p>
+          <h2>Ocean</h2>
+          <p class="role">Software Engineer</p>
+          <p class="description">
+            I build clean, performant web applications with modern technologies.
           </p>
+
+          <div class="hero-tombol">
+            <button class="btn-primary">Got a project?</button>
+            <button class="btn-outline">My resume</button>
+          </div>
+
         </div>
 
         <div class="hero-kanan">
+          <div class="hero-img-wrapper">
           <img src="uisi.jpg" width="3 00px" height="100px" />
+          </div>
         </div>
       </section>
 
       <!-- Section Skill -->
       <section id="skills">
+        <div class="section-header">
+        <span class="section-label">Expertise</span>
         <h2>Skills</h2>
-        <div class="skill-hero">
+        <p class="section-desc">
+          Technologies and tools I work with.
+        </p>
+      </div>
+
+        
           <ul>
             <li>
               <img
@@ -100,19 +117,25 @@
               <p>Figma</p>
             </li>
           </ul>
-        </div>
+       
       </section>
 
       <!-- Section Project -->
       <section id="projects">
-        <h2>My Projects</h2>
 
-        <div class="project-hero">
-          <div>
+      <div class="section-header">
+        <span class="section-label">Portfolio</span>
+        <h2>My Projects</h2>
+        <p class="section-desc">
+          A selection of recent work I've been involved in.
+        </p>
+      </div>
+
+      <div class="project-hero">
+          <article>
             <div class="project-img">
               <img src="project.png" alt="logo uisi" />
             </div>
-
             <div class="project-body">
               <h4>Surplus Hub</h4>
               <p>Web-based Point of Sale (POS) System</p>
@@ -122,10 +145,9 @@
                 <span>JS</span>
               </div>
               <button>Lihat Project</button>
-            </div>
-          </div>
+          </article>
 
-          <div>
+          <article>
             <div class="project-img">
               <img src="project.png" alt="logo uisi" />
             </div>
@@ -139,9 +161,9 @@
               </div>
               <button>Lihat Project</button>
             </div>
-          </div>
+          </article>
 
-          <div>
+          <article>
             <div class="project-img">
               <img src="project.png" alt="logo uisi" />
             </div>
@@ -154,13 +176,19 @@
               <span>JS</span>
             </div>
             <button>Lihat Project</button>
-          </div>
-        </div>
+          </article>
+
       </section>
 
       <!-- Section Education -->
       <section id="education">
+
+      <div class="section-header">
+        <span class="section-label">Learning</span>
         <h2>Education</h2>
+        <p class="section-desc">My academic background and courses</p>
+      </div>
+
 
         <div class="education-card">
           <div class="box-card">
@@ -189,7 +217,13 @@
 
       <!-- Section Experience -->
       <section id="experience">
-        <h2>Experience</h2>
+              <div class="section-header">
+        <span class="section-label">Experience</span>
+        <h2>Work Experience</h2>
+        <p class="section-desc">
+          Roles and experiences I’ve been part of.
+        </p>
+      </div>
 
         <div class="experience-hero">
           <div>
@@ -210,7 +244,11 @@
 
       <!-- Section Contact -->
       <section id="contact">
-        <h2>Contact</h2>
+        <div class="section-header">
+        <span class="section-label">Get in touch</span>
+        <h2>Contact Me</h2>
+        
+      </div>
 
         <div class="contact-wrapper">
           <div class="contact-info">
@@ -257,8 +295,32 @@
     </main>
 
     <!-- Footer -->
-    <footer>
-      <p>&copy; 2023 My Website. Made by love.</p>
+      <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>Ocean<span class="accent">.</span></h3>
+          <p>
+            Software Engineer based in Surabaya, building modern web
+            experiences.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about-me">About</a>
+          <a href="#project">Projects</a>
+          <a href="#skill">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Me</h4>
+          <a href="">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ocean. All rights reserved.</p>
+      </div>
     </footer>
   </body>
 </html>
